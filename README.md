@@ -24,6 +24,6 @@ Improvement to be implemented:
   - Colour Palette 
   - UX
 
-The working source remains in the local Sylva project; the initial full
-source snapshot is retained locally on branch `release-v1-snapshot`.
+All localised 3d assets are transferred into this repo.
+
 
