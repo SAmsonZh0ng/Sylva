@@ -1,6 +1,6 @@
 # Sylva
 
-First published release of Sylva, an automatic plant-care product concept.
+First published release of Sylva, an automatic plant-care product concept with future IoT development.
 
 **Live site: https://samsonzh0ng.github.io/sylva/**
 
@@ -11,6 +11,12 @@ Some first-release files are stored in a split archive in `.release/`. The archi
 contains only the remaining static website files and is unpacked during deployment.
 
 For further updates, the complete website and its release manifest/archive
-together. The working source remains in the local Sylva project; the initial full
+together. 
+  - No current plan to host with http/s
+  - Asset loading latency as the primary issue
+  - Planning on replacing Pre-cyclys-rendered animation with WebGL & Three.js
+  - Potential 3DGS with Mixed Reality features
+
+The working source remains in the local Sylva project; the initial full
 source snapshot is retained locally on branch `release-v1-snapshot`.
 
