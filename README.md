@@ -17,6 +17,13 @@ together.
   - Planning on replacing Pre-cyclys-rendered animation with WebGL & Three.js
   - Potential 3DGS with Mixed Reality features
 
+Improvement to be implemented:
+  - Dynamic Scroll Motion
+  - Micro-interaction _e.g. Glassmorphism_ 
+  - UI layering
+  - Colour Palette 
+  - UX
+
 The working source remains in the local Sylva project; the initial full
 source snapshot is retained locally on branch `release-v1-snapshot`.
 
